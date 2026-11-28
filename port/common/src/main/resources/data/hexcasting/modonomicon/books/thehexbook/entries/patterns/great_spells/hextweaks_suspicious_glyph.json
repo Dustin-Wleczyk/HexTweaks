@@ -1,0 +1,33 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:skeleton_skull"
+  },
+  "id": "hexcasting:patterns/great_spells/hextweaks_suspicious_glyph",
+  "name": "hexcasting.spell.hextweaks:suicide",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:suicide",
+      "input": "",
+      "op_id": "hextweaks:suicide",
+      "output": "",
+      "text": "guide.hextweaks.patterns.great_spells.suspicious_glyph.0.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

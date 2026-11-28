@@ -1,0 +1,38 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:water"
+      }
+    },
+    "id": "minecraft:potion"
+  },
+  "id": "hexcasting:patterns/spells/hextweaks_nausea",
+  "name": "hexcasting.spell.hextweaks:nausea",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:nausea",
+      "input": "guide.hextweaks.patterns.spells.nausea.0.input",
+      "op_id": "hextweaks:nausea",
+      "output": "",
+      "text": "guide.hextweaks.patterns.spells.nausea.0.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

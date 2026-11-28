@@ -1,0 +1,32 @@
+plugins { id 'hex.acceptance' }
+version = '3.2.3+26.3.1'
+
+evaluationDependsOn('common')
+def commonSources = project('common').sourceSets.main
+sourceSets.main {
+    java.setSrcDirs(['neoforge/src/main/java'])
+    kotlin.setSrcDirs(['neoforge/src/main/kotlin'])
+    resources.setSrcDirs(['common/src/main/resources', 'neoforge/src/main/resources'])
+}
+tasks.named('compileKotlin') {
+    // Keep Kotlin internal method suffixes as published before the split.
+    compilerOptions.moduleName = 'hextweaks'
+    def commonKotlin = project('common').tasks.named('compileKotlin')
+    compilerOptions.freeCompilerArgs.add(commonKotlin.flatMap { it.destinationDirectory }.map {
+        "-Xfriend-paths=${it.asFile.absolutePath}"
+    })
+}
+dependencies {
+    compileOnly project('common')
+}
+neoForge.mods.named('hextweaks') { sourceSet commonSources }
+tasks.named('jar', Jar) {
+    from(commonSources.output.classesDirs) {
+        // Common defines classes only. Keep the original platform package map.
+        exclude 'META-INF/hextweaks.kotlin_module'
+    }
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+tasks.named('runAcceptanceServer') {
+    classpathProvider.setFrom(configurations.runtimeClasspath)
+}

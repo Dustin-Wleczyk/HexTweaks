@@ -1,0 +1,153 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:book"
+  },
+  "id": "hexcasting:patterns/hextweaks_hextweaks_dict",
+  "name": "hextweaks.entry.hextweaks.dict",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hextweaks.patterns.hextweaks_dict.0.text",
+      "title": "guide.hextweaks.patterns.hextweaks_dict.0.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:dict/new",
+      "input": "",
+      "op_id": "hextweaks:dict/new",
+      "output": "guide.hextweaks.patterns.hextweaks_dict.1.output",
+      "text": "guide.hextweaks.patterns.hextweaks_dict.1.text",
+      "title": "guide.hextweaks.patterns.hextweaks_dict.1.header",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:dict/from",
+      "input": "guide.hextweaks.patterns.hextweaks_dict.2.input",
+      "op_id": "hextweaks:dict/from",
+      "output": "guide.hextweaks.patterns.hextweaks_dict.2.output",
+      "text": "guide.hextweaks.patterns.hextweaks_dict.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:dict/break",
+      "input": "guide.hextweaks.patterns.hextweaks_dict.3.input",
+      "op_id": "hextweaks:dict/break",
+      "output": "guide.hextweaks.patterns.hextweaks_dict.3.output",
+      "text": "guide.hextweaks.patterns.hextweaks_dict.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:dict/break/single",
+      "input": "guide.hextweaks.patterns.hextweaks_dict.4.input",
+      "op_id": "hextweaks:dict/break/single",
+      "output": "guide.hextweaks.patterns.hextweaks_dict.4.output",
+      "text": "guide.hextweaks.patterns.hextweaks_dict.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:dict/size",
+      "input": "guide.hextweaks.patterns.hextweaks_dict.5.input",
+      "op_id": "hextweaks:dict/size",
+      "output": "guide.hextweaks.patterns.hextweaks_dict.5.output",
+      "text": "guide.hextweaks.patterns.hextweaks_dict.5.text",
+      "title": "guide.hextweaks.patterns.hextweaks_dict.5.header",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:dict/set",
+      "input": "guide.hextweaks.patterns.hextweaks_dict.6.input",
+      "op_id": "hextweaks:dict/set",
+      "output": "guide.hextweaks.patterns.hextweaks_dict.6.output",
+      "text": "guide.hextweaks.patterns.hextweaks_dict.6.text",
+      "title": "guide.hextweaks.patterns.hextweaks_dict.6.header",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:dict/get",
+      "input": "guide.hextweaks.patterns.hextweaks_dict.7.input",
+      "op_id": "hextweaks:dict/get",
+      "output": "guide.hextweaks.patterns.hextweaks_dict.7.output",
+      "text": "guide.hextweaks.patterns.hextweaks_dict.7.text",
+      "title": "guide.hextweaks.patterns.hextweaks_dict.7.header",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:dict/remove",
+      "input": "guide.hextweaks.patterns.hextweaks_dict.8.input",
+      "op_id": "hextweaks:dict/remove",
+      "output": "guide.hextweaks.patterns.hextweaks_dict.8.output",
+      "text": "guide.hextweaks.patterns.hextweaks_dict.8.text",
+      "title": "guide.hextweaks.patterns.hextweaks_dict.8.header",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:dict/thoths",
+      "input": "guide.hextweaks.patterns.hextweaks_dict.9.input",
+      "op_id": "hextweaks:dict/thoths",
+      "output": "guide.hextweaks.patterns.hextweaks_dict.9.output",
+      "text": "guide.hextweaks.patterns.hextweaks_dict.9.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

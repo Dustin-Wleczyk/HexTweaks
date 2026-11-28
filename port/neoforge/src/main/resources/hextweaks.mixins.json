@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "net.walksanator.hextweaks.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["PebblesDrawingMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

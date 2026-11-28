@@ -1,0 +1,33 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:end_crystal"
+  },
+  "id": "hexcasting:patterns/great_spells/hextweaks_craftgrandscroll",
+  "name": "hexcasting.spell.hextweaks:craft/grandscroll",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:craft/grandscroll",
+      "input": "guide.hextweaks.patterns.great_spells.craftgrandscroll.0.input",
+      "op_id": "hextweaks:craft/grandscroll",
+      "output": "",
+      "text": "guide.hextweaks.patterns.great_spells.craftgrandscroll.0.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

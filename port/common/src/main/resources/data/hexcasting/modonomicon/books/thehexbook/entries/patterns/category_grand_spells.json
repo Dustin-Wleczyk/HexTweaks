@@ -1,0 +1,16 @@
+{
+  "category": "hexcasting:patterns",
+  "category_to_open": "hexcasting:patterns/grand_spells",
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "icon": {
+    "texture": "minecraft:textures/mob_effect/wither.png"
+  },
+  "id": "hexcasting:patterns/category_grand_spells",
+  "name": "hextweaks.entry.grand_spells",
+  "sort_number": 2,
+  "type": "modonomicon:category_link",
+  "x": 0,
+  "y": 0
+}

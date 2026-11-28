@@ -1,0 +1,31 @@
+{
+  "category": "hexcasting:patterns/grand_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:wither_skeleton_skull"
+  },
+  "id": "hexcasting:patterns/grand_spells/hextweaks_massmindflay",
+  "name": "hexcasting.spell.hextweaks:grand/massbrainsweep",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hextweaks:grand/massbrainsweep",
+      "text": "guide.hextweaks.patterns.grand_spells.massmindflay.0.text",
+      "title": "guide.hextweaks.patterns.grand_spells.massmindflay.0.title",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,12 @@
+{
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "description": "guide.hextweaks.patterns.grand_spells.0.category_description",
+  "display_mode": "index",
+  "icon": {
+    "texture": "minecraft:textures/mob_effect/wither.png"
+  },
+  "name": "hextweaks.entry.grand_spells",
+  "sort_number": 2
+}

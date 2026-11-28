@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/walksanatora/HexTweaks.git",
+  "pinned_revision": "47fe59b304d979041c64c1d24ee7ca5916323b29",
+  "original_notice_files": {
+    "LICENCE": "7006dc1cb48d3cdd70073269ba0634a179be84d890645227889fa379426a7cef"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "hextweaks-3.2.3+26.3.1.dev.sha256-069c7be86fa9.jar",
+  "reference_rc3_sha256": "069c7be86fa95e18bb93ea31f5b11d495a2fde3693329527256429180c7d145c",
+  "upstream_author_attribution": "Walksanator (2023)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

@@ -1,0 +1,35 @@
+{
+  "category": "hexcasting:patterns/grand_spells/mass_mindflay",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "mod:hexal",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "minecraft:amethyst_block"
+  },
+  "id": "hexcasting:patterns/grand_spells/mass_mindflay/hextweaks_create_slipway",
+  "load_condition": {
+    "mod_id": "hexal",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "hextweaks.page.mass_mindflay.create_slipway",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexal",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hextweaks.patterns.grand_spells.mass_mindflay.create_slipway.0.text",
+      "title": "guide.hextweaks.patterns.grand_spells.mass_mindflay.create_slipway.0.title",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 80,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

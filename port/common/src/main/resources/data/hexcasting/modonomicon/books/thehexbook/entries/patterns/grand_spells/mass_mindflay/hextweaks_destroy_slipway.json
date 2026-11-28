@@ -1,0 +1,35 @@
+{
+  "category": "hexcasting:patterns/grand_spells/mass_mindflay",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "mod:hexal",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "hexcasting:amethyst_dust_block"
+  },
+  "id": "hexcasting:patterns/grand_spells/mass_mindflay/hextweaks_destroy_slipway",
+  "load_condition": {
+    "mod_id": "hexal",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "hextweaks.page.mass_mindflay.destroy_slipway",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexal",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hextweaks.patterns.grand_spells.mass_mindflay.destroy_slipway.0.text",
+      "title": "guide.hextweaks.patterns.grand_spells.mass_mindflay.destroy_slipway.0.title",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 16,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}
