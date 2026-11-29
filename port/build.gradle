@@ -30,3 +30,8 @@ tasks.named('jar', Jar) {
 tasks.named('runAcceptanceServer') {
     classpathProvider.setFrom(configurations.runtimeClasspath)
 }
+
+dependencies {
+    acceptanceCompileOnly 'com.klikli_dev:modonomicon-26.3-neoforge:2.23.1'
+    acceptanceCompileOnly 'org.hexcasting.addons.fixture:hexoverpowered:0.12.3+26.3.1'
+}

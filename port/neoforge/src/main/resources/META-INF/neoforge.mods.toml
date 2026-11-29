@@ -11,7 +11,7 @@ description="Scrolls and casting utilities for Hex Casting."
 [[dependencies.hextweaks]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.98]"
+versionRange="[26.3.0.98,26.3.0.102]"
 ordering="NONE"
 side="BOTH"
 

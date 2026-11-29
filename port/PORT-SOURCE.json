@@ -9,6 +9,7 @@
     "neoforge": "26.3.0.98",
     "java": 25
   },
+  "neoforge_compatibility": "[26.3.0.98,26.3.0.102]",
   "reference_rc3_jar": "hextweaks-3.2.3+26.3.1.dev.sha256-069c7be86fa9.jar",
   "reference_rc3_sha256": "069c7be86fa95e18bb93ea31f5b11d495a2fde3693329527256429180c7d145c",
   "upstream_author_attribution": "Walksanator (2023)",

@@ -68,7 +68,7 @@ class HexTweaks(bus: IEventBus) {
             register("page/left", "eedw", HexDir.SOUTH_EAST, FlipPage(false))
             register("suicide", "dewdeqwwedaqedwadweqewwd", HexDir.WEST, SuspiciousGlyph)
             register("nausea", "weed", HexDir.EAST, NadirOfNausea)
-            register("itter", "wdwaw", HexDir.NORTH_EAST, PebblesPurification)
+            register("itter", "wdwaww", HexDir.NORTH_EAST, PebblesPurification)
             registerDictionaries()
         }
 

@@ -231,10 +231,10 @@ public final class HexTweaksAcceptance {
         var iteration = "hextweaks:itter";
         var entry = action(key(iteration));
         check(entry != null, "original Pebbles' Purification drawing is registered");
-        var drawn = HexPattern.fromAngleString("wdwaw", HexDir.NORTH_EAST);
+        var drawn = entry.prototype();
         player.getInventory().setItem(10, ItemMediaHolder.withMedia(new ItemStack(HexItems.BATTERY.get()), FUND, FUND));
         var before = media();
-        check(cast(drawn, new DoubleIota(4.5)), "original pattern rounds to the nearest integer");
+        check(cast(drawn, new DoubleIota(4.5)), "Pebbles drawing rounds to the nearest integer");
         var entries = ((ListIota) lastCast.getImage().getStack().get(0)).getList();
         check(entries.size() == 5 && entries.get(0).equals(new DoubleIota(0)) && entries.get(4).equals(new DoubleIota(4)),
                 "original iteration produces zero through the rounded count less one");
@@ -242,7 +242,7 @@ public final class HexTweaksAcceptance {
         check(cast(drawn, prefix, new DoubleIota(2))
                 && lastCast.getImage().getStack().get(0).equals(prefix)
                 && lastCast.getImage().getStack().get(1) instanceof ListIota,
-                "the northeast original Pebbles drawing leaves a lower stack value in place");
+                "the Pebbles drawing leaves a lower stack value in place");
         var inequality = HexPattern.fromAngleString("wdwaw", HexDir.EAST);
         check(cast(inequality, new DoubleIota(0), new DoubleIota(1))
                 && lastCast.getImage().getStack().get(0) instanceof at.petrak.hexcasting.api.casting.iota.BooleanIota equalTypes
