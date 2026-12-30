@@ -6,16 +6,15 @@ Please do not open pull requests on this fork. Send proposed changes for the ori
 
 ## Build the port
 
-From the root of a local checkout of the `neoforge-26.3` branch, use JDK 25 and the Gradle wrapper in `port/`. Guide conversion also uses Python 3. The first build needs network access for the wrapper, plugins and ordinary Gradle dependencies.
+From the root of a local checkout of the `neoforge-26.3` branch, use JDK 25 and the included Gradle wrapper. Guide conversion also uses Python 3. The first build needs network access for the wrapper, plugins and ordinary Gradle dependencies.
 
-Set `HEXPORT_MAVEN` to a Maven directory containing the exact paths and SHA-256 values in the [build-input lock](port/dependency-lock.json). Use the pinned Hex Casting JAR and POM and any additional files listed for this project. The historical HexPort-produced artifacts are currently available through the local build-input kit. A fresh checkout needs access to those exact files before it can build.
+Set `HEXPORT_MAVEN` to a Maven directory containing the exact paths and SHA-256 values in the [build-input lock](dependency-lock.json). Use the pinned Hex Casting JAR and POM and any additional files listed for this project. Use the [Hex Casting bootstrap](https://github.com/Dustin-Wleczyk/HexMod#build-from-source) to produce the locked inputs from sibling checkouts.
 
 ```sh
-cd port
 ./gradlew "-PhexLocalMaven=${HEXPORT_MAVEN:?Set HEXPORT_MAVEN to the extracted maven directory}" :jar
 ```
 
-In Windows PowerShell, run `cd port` followed by `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `port/build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 through 26.3.0.102 profile’s `mods/` directory.
+In Windows PowerShell, run `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 through 26.3.0.102 profile’s `mods/` directory.
 
 ### Required runtime dependencies
 
@@ -28,11 +27,11 @@ Hexal for slipway sacrifice
 
 ### Pinned local build and verification inputs
 
-- `at.petrak.hexcasting:hexcasting:1.0.0+26.3.r34.e4eb6b46ee9b` (pinned-base)
+- `at.petrak.hexcasting:hexcasting:1.0.0+26.3.r35.2c710261421d` (pinned-base)
 
 ## Notices
 
-The original [LICENCE](LICENCE) retains the MIT terms and the verbatim `Copyright (c) 2023 Walksanator` notice. The port uses that notice and the pinned Forge MIT declaration. The pinned Fabric WTFPL declaration remains in the original source tree. [Port provenance](port/PORT-SOURCE.json)
+The original [LICENCE](LICENCE) retains the MIT terms and the verbatim `Copyright (c) 2023 Walksanator` notice. The port uses that notice and the pinned Forge MIT declaration. The pinned Fabric WTFPL declaration remains in the original source tree. [Port provenance](PORT-SOURCE.json)
 
 
 ## Original upstream documentation
@@ -51,4 +50,4 @@ JARs in the corresponding acceptance runtime profile.
 
 ## Build inputs from public sources
 
-To prepare the locked dependencies from public sources, use the [Hex Casting bootstrap](https://github.com/Dustin-Wleczyk/HexMod/blob/neoforge-26.3/port/README.md#build-from-source) with this port and its producer checkouts. Pass its Maven directory to the documented wrapper command.
+To prepare the locked dependencies from public sources, use the [Hex Casting bootstrap](https://github.com/Dustin-Wleczyk/HexMod/blob/neoforge-26.3/README.md#build-from-source) with this port and its producer checkouts. Pass its Maven directory to the documented wrapper command.
